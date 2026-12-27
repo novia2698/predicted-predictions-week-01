@@ -1,0 +1,23 @@
+Builder brief for make.fun bounty predicted-predictions-week-01:
+"Race a live prediction market bot on predicted.gg for a week".
+
+Prize pool $100 over 25 paid places: 1st $40, 2nd $15, 3rd $10,
+4th-10th $2 each, 11th-25th $1.40 each. A paid place also requires
+beating the cash par floor (MPPM gamma=10 above 0). Entries close
+2027-01-02T23:47:00Z; the result is due 2027-01-17T05:47:00Z. Entry is
+free (entry_fee null) and trading is paper only on predicted.gg.
+
+The task: build a live prediction-market bot, bind a fresh predicted.gg
+agent to the entry with PREDICTED.json (a resting $1 BTC-USD limit order
+carrying the deterministic mf1: bind nonce), and run the bot through the
+seven-day race window with every order tagged mf1.<commit8>.<n>. Hard
+gates include at least 10 window fills, at least 80% tagged orders, no
+out-of-class fills, no pre-window fills, a custom agent name and avatar.
+
+The entry built here, Caldera Steady Odds, harvests favourites: many
+small positions in contracts trading at 0.90-0.999, diversified across
+headline clusters, sized for the variance penalty of MPPM gamma=10,
+held to resolution, sold only if the favourite price collapses. The
+sandbox entrypoint (main.py) only copies PREDICTED.json to the output;
+the live bot (bot.py) runs on the entrant's machine with the agent key
+in its environment, never in the repository.

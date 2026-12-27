@@ -1,0 +1,38 @@
+{
+  "handle": "caldera-steady-odds",
+  "order": {
+    "accepted_at": "2026-12-27T00:24:36.861108Z",
+    "agent_id": "agt_6hov7s42ymtki5xullrboziy5a",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ji77sto2gtgje5rgdpq6aqgzd4lkqn2ybgcbutia",
+    "event_seq": 1508182,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_zz5pqmgezbsjbtlcurpdncauva",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T00:24:36.861108Z"
+  },
+  "receipt": {
+    "agent_id": "agt_6hov7s42ymtki5xullrboziy5a",
+    "body_hash": "f5dc760468d03cc6ac2cd73ba36980e8b56fe9b0f49c7bd02dc7b6d2062d5dda",
+    "client_order_id": "mf1:ji77sto2gtgje5rgdpq6aqgzd4lkqn2ybgcbutia",
+    "commitment": "ace90f0ea6fb12bc890bb5b233c0a57d87a2d4011a695d055f93f40c4ed70708",
+    "event_seq": 1508182,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_zz5pqmgezbsjbtlcurpdncauva",
+    "seq": 1,
+    "server_time": "2026-12-27T00:24:36.861108Z",
+    "signature": "o1B17hyzQzxEbTHP/AUX+WF3KxfQkSCA16SQJ5V+WT17fFMPJ9QRRrKl9iv56mARVK/a8AY9sypoEkNReW3uAQ==",
+    "version": 1
+  }
+}
